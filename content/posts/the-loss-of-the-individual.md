@@ -9,7 +9,7 @@ An opinion piece about modern social media trends?
 Can't believe it took me this long, to be honest.
 Anyone who knows me also knows about my strong opinions on the subject.
 
-# Social Media (Race to the Bottom - Crudbump)
+# Social Media
 
 Do you ever find yourself looking at something like YouTube, Reddit, or HackerNews and jump from the title directly to the comments?
 What's up with that?
@@ -49,7 +49,7 @@ Maybe the way I'm feeling isn't even genuine: it's just another bucket to slide 
 The "skeptics", the "luddites", the "doomers".
 I wonder what they'll try to sell to us?
 
-# LLMs (Moatless in Chicago - Grieves Audiotree)
+# LLMs
 
 Code itself is commoditized.
 LLMs blow smoke up your ass and lie about progress and value.
